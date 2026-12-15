@@ -14,7 +14,4 @@ build
 .env
 npm-debug.log
 yarn.lock
-public/polymer-components.vulcanized.html
-
-package-lock.json
 dist
