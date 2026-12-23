@@ -31,7 +31,7 @@
     "url": "https://github.com/Brightspace/d2l-hypermedia-constants/issues"
   },
   "devDependencies": {
-    "@babel/cli": "^7.1.5",
+    "@babel/cli": "^8.1.8",
     "@babel/core": "^7.1.5",
     "@babel/preset-env": "^7.1.5",
     "babel-plugin-add-module-exports": "^1.0.0"
